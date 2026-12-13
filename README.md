@@ -9,7 +9,7 @@
 <div align="center">    rbcyb20266: боюсь суда божьего
    <br>   <br>   <br>
 <br> 
-<div align="center">
+
 <p>
 <img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> <img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> 
 <img src="KISNI24.png" alt="image" width="9995" height="100" align="right"> <img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> 
@@ -20,7 +20,7 @@
  <br>    <br>   <br>   <br>   <br>  
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=395&height=35&lines=%D1%8F+%D0%BF%D1%8B%D1%82%D0%B0%D1%8E%D1%81%D1%8C+%D0%BC%D1%8B%D1%81%D0%BB%D0%B8%D1%82%D1%8C+%D1%88%D0%B8%D1%80%D0%B5%2C+%D0%BD%D0%BE+%D1%8F+%D0%BB%D0%B5%D0%B6%D1%83+%D0%BD%D0%B0+%D1%80%D0%BE%D0%B6%D0%BE%D0%BD." alt="Typing SVG" /></a>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=420&height=35&lines=%D1%8F+%D0%BD%D0%B5+%D0%B4%D1%83%D0%BC%D0%B0%D1%8E+%D0%BE+%D1%82%D0%BE%D0%BC%2C+%D1%87%D1%82%D0%BE+%D0%BC%D0%BE%D0%B9+%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA+%D0%BD%D0%B5+%D0%B2%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D1%91%D0%BD" alt="Typing SVG" /></a><a href="https://github.com/bedrockswg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=125&height=35&lines=%40%40BBBEDROCK" alt="Typing SVG" /></a>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=435&height=35&lines=I'm+the+bullet%2C+I+don't+care+where+I+land" alt="Typing SVG" /></a>
+ <br> <div align="center">  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=435&height=35&lines=I'm+the+bullet%2C+I+don't+care+where+I+land" alt="Typing SVG" /></a>
 
 
 
