@@ -1,11 +1,28 @@
-
-   <br>
   <div align="center">
    <img src="https://visitor-badge.laobi.icu/badge?page_id=user-aW6shiiIIit.user-aW6shiiIIit&left_color=black&right_color=black&left_text=blyadushnik"/>
     <br>
+     <br> <div align="center">
+    <br> rbcyb2015: боюсь фредди фазбер
      <br> 
-    <br>  rbcyb кисни 2015: боюсь фредди
-     <br> 
-<br>  <img src="https://github.com/user-aW6shiiIIit/user-aW6shiiIIit/blob/3dafd2d55d4fad619cefaf8766843a20b7f2892b/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20(6).jpg" alt="image" width="550" height="100" >  <br> 
+<br>  <div align="center"> <img src="https://github.com/user-aW6shiiIIit/user-aW6shiiIIit/blob/3dafd2d55d4fad619cefaf8766843a20b7f2892b/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20(6).jpg" alt="image" width="1000" height="100" >  <br> 
       <br> 
-    rbcyb кисни 20266: боюсь суда божьего
+<div align="center">    rbcyb20266: боюсь суда божьего
+   <br>   <br>   <br>
+<br> 
+<div align="center">
+<p>
+<img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> <img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> 
+<img src="KISNI24.png" alt="image" width="9995" height="100" align="right"> <img src="KISNI24.png" alt="image" width="9995" height="100" align="left"> 
+<img src="KISNI24.png" alt="image" width="9995" height="100" align="right"> 
+<img src="KISNI24.png" alt="image" width="9995" height="100" align="right"> 
+   </p>
+ <br clear="both"/> 
+ <br>    <br>   <br>   <br>   <br>  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=395&height=35&lines=%D1%8F+%D0%BF%D1%8B%D1%82%D0%B0%D1%8E%D1%81%D1%8C+%D0%BC%D1%8B%D1%81%D0%BB%D0%B8%D1%82%D1%8C+%D1%88%D0%B8%D1%80%D0%B5%2C+%D0%BD%D0%BE+%D1%8F+%D0%BB%D0%B5%D0%B6%D1%83+%D0%BD%D0%B0+%D1%80%D0%BE%D0%B6%D0%BE%D0%BD." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=420&height=35&lines=%D1%8F+%D0%BD%D0%B5+%D0%B4%D1%83%D0%BC%D0%B0%D1%8E+%D0%BE+%D1%82%D0%BE%D0%BC%2C+%D1%87%D1%82%D0%BE+%D0%BC%D0%BE%D0%B9+%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA+%D0%BD%D0%B5+%D0%B2%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D1%91%D0%BD" alt="Typing SVG" /></a><a href="https://github.com/bedrockswg"><img src="https://readme-typing-svg.demolab.com?font=impact&weight=900&size=19&duration=2&pause=20000&color=F7F7F7&multiline=true&width=125&height=35&lines=%40%40BBBEDROCK" alt="Typing SVG" /></a>
+<img width="1100" height="418" alt="image" src="https://github.com/user-attachments/assets/a4c0a077-c2a7-4571-ba39-cdf85475d695" />
+
+
+
+
+
